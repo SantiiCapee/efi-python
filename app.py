@@ -10,10 +10,10 @@ from views import UserAPI, UserDetailAPI, UserRegisterAPI, LoginAPI
 
 app = Flask(__name__)
 app.config['SQLALCHEMY_DATABASE_URI'] = (
-    'mysql+pymysql://BD2021:BD2021itec@143.198.156.171:3306/movies_pp1'
+    'mysql+pymysql://BD2021:BD2021itec@143.198.156.171:3306/db_moviesCapellino'
 )
 app.config['SQLALCHEMY_TRACK_NOTIFICATIONS'] = False
-app.config['JWT_SECRET_KEY'] = 'cualquier-cosa'
+app.config['JWT_SECRET_KEY'] = 'cualquier-cosa-123'
 
 jwt = JWTManager(app)
 db.init_app(app)
